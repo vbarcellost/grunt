@@ -2,6 +2,12 @@
   "name": "projeto-grunt",
   "version": "1.0.0",
   "description": "Projeto com automação via Grunt",
+  "scripts": {
+    "grunt": "grunt",
+    "less": "grunt less",
+    "uglify": "grunt uglify",
+    "watch": "grunt watch"
+  },
   "devDependencies": {
     "grunt": "^1.6.1",
     "grunt-contrib-less": "^2.0.0",
