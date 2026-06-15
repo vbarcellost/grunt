@@ -1,0 +1,48 @@
+@primary-color: #4a90d9;
+@secondary-color: #2c3e50;
+@font-size-base: 16px;
+
+body {
+  font-size: @font-size-base;
+  color: @secondary-color;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  .header {
+    background-color: @primary-color;
+    color: white;
+    padding: 20px;
+
+    h1 {
+      font-size: @font-size-base * 2;
+      margin: 0;
+    }
+  }
+
+  .content {
+    padding: 20px 0;
+
+    p {
+      line-height: 1.6;
+    }
+  }
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: @primary-color;
+  color: white;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: darken(@primary-color, 10%);
+  }
+}

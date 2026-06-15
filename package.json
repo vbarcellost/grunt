@@ -1,0 +1,11 @@
+{
+  "name": "projeto-grunt",
+  "version": "1.0.0",
+  "description": "Projeto com automação via Grunt",
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-less": "^2.0.0",
+    "grunt-contrib-uglify": "^5.2.2",
+    "grunt-contrib-watch": "^1.1.0"
+  }
+}
